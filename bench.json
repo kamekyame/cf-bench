@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "runtime": "Deno/2.5.2 aarch64-apple-darwin",
+  "cpu": "Apple M4",
+  "benches": [
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Cache",
+      "name": "Hit",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 18107625,
+            "max": 93927166,
+            "avg": 26891833,
+            "p75": 24180708,
+            "p99": 93927166,
+            "p995": 93927166,
+            "p999": 93927166,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    },
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Cache",
+      "name": "Miss",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 39412834,
+            "max": 170739542,
+            "avg": 73321644,
+            "p75": 86682875,
+            "p99": 170739542,
+            "p995": 170739542,
+            "p999": 170739542,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    },
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Cache",
+      "name": "RefreshHit",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 40116250,
+            "max": 161217459,
+            "avg": 57250946,
+            "p75": 70240750,
+            "p99": 161217459,
+            "p995": 161217459,
+            "p999": 161217459,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    },
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Lambda@Edge",
+      "name": "Viewer Request",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 56358167,
+            "max": 136566583,
+            "avg": 89745797,
+            "p75": 115255833,
+            "p99": 136566583,
+            "p995": 136566583,
+            "p999": 136566583,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    },
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Lambda@Edge",
+      "name": "Viewer Request + Origin Request",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 76261375,
+            "max": 181464208,
+            "avg": 110024160,
+            "p75": 116024917,
+            "p99": 181464208,
+            "p995": 181464208,
+            "p999": 181464208,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    },
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Lambda@Edge",
+      "name": "Viewer Request + Origin Request + Origin Response",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 103871042,
+            "max": 319714125,
+            "avg": 132153500,
+            "p75": 128949041,
+            "p99": 319714125,
+            "p995": 319714125,
+            "p999": 319714125,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    },
+    {
+      "origin": "file:///Users/kamekyame/Documents/cf-bench/bench.ts",
+      "group": "Lambda@Edge",
+      "name": "Viewer Request + Origin Request + Origin Response + Viewer Response",
+      "baseline": false,
+      "results": [
+        {
+          "ok": {
+            "n": 51,
+            "min": 125574083,
+            "max": 307246833,
+            "avg": 154262286,
+            "p75": 149570958,
+            "p99": 307246833,
+            "p995": 307246833,
+            "p999": 307246833,
+            "highPrecision": true,
+            "usedExplicitTimers": false
+          }
+        }
+      ]
+    }
+  ]
+}

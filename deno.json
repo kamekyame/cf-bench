@@ -1,0 +1,15 @@
+{
+  "tasks": {
+    "bench": "deno bench -A --json --env > bench.json"
+  },
+  "imports": {
+    "@david/dax": "jsr:@david/dax@^0.43.2",
+    "@manzt/jupyter-helper": "jsr:@manzt/jupyter-helper@^0.0.4",
+    "@observablehq/plot": "npm:@observablehq/plot@^0.6.17",
+    "aws-cdk-lib": "npm:aws-cdk-lib@^2.216.0",
+    "sharp": "npm:sharp@^0.34.4"
+  },
+  "fmt": {
+    "exclude": ["cdk.out"]
+  }
+}

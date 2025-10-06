@@ -1,0 +1,5 @@
+{
+  "app": "deno run -A app.ts",
+  "versionReporting": false,
+  "pathMetadata": false
+}
